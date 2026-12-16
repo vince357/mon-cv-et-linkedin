@@ -13,7 +13,7 @@ En 1996, j'ai cofondé ITNetwork, agence de développement d'applications web. J
 • un extranet doublé d'un réseau social privé, pour le Département de l'Essonne et ses communes ;
 • de nombreux sites WordPress pour le FCBA.
 
-Dans mes développements, je me suis toujours attaché à appliquer au mieux le RGAA et les WCAG. J'en fais aujourd'hui mon métier : j'ai suivi la formation « Développer des sites web accessibles et conformes au RGAA » d'Access42 et je me forme à l'audit RGAA en octobre 2026.
+Dans mes développements, je me suis toujours attaché à appliquer au mieux le RGAA et les WCAG. J'en fais aujourd'hui mon métier : j'ai obtenu en décembre 2026 la certification « Développer des sites web accessibles et conformes au RGAA » d'Access42 (RS6838, enregistrée par France Compétences) et j'ai suivi la formation à l'audit RGAA d'Access42.
 
 Ce que je vous apporte :
 • Une double lecture, technique et utilisateur : je comprends pourquoi un composant bloque un lecteur d'écran ou un clavier, et je sais proposer une correction réaliste à vos développeurs.
@@ -73,7 +73,15 @@ Environnement : HTML, CSS, Sass, JavaScript, React, PHP, Symfony, MySQL, WordPre
 - **Baccalauréat série C** · 1990
 
 ## Licences et certifications
-À ajouter après chaque examen (certification Access42 "dév" prévue le 27 novembre 2026, certif audit prévue le 22 janvier 2027).
+### Développer des sites web accessibles et conformes au RGAA (RGAA 4)
+- **Organisme émetteur** : Access42
+- **Date d'émission** : décembre 2026 (certificat délivré le 14/12/2026) · pas de date d'expiration
+- **ID de la certification** : RS6838 (répertoire spécifique de France Compétences)
+- **URL de la certification** : https://certificate.bcdiploma.com/check/E24C92BA553427E43F0A03C9F759D0132E75017655891B26C8401380CA052A42RzB3cFh4N3pZcEpyd045a2ttWU90bHpNaW9nNW5EVURLcmRzMmg0OFpOWnowSlJq
+- **Compétences associées** : Accessibilité numérique · RGAA · WCAG · Développement front-end
+- **Média** : joindre `certifications/Access42 - Developper des sites web accessibles et conformes au RGAA - 2026-12-14.pdf`
+
+À ajouter ensuite : certification Access42 « audit » (examen prévu le 22 janvier 2027).
 
 ## Compétences
 **À retirer** : Digital Marketing

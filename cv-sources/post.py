@@ -10,6 +10,7 @@ for a in [a for pg in pdf.pages for a in pg.get('/Annots', [])]:
         if u.startswith('tel:'): t = 'Appeler le 06 63 02 63 57'
         elif u.startswith('mailto:'): t = 'Écrire à ' + u[7:]
         elif 'ifprofs' in u: t = 'Site IFprofs (ifprofs.org)'
+        elif 'bcdiploma' in u: t = 'Vérifier la certification Access42 « Développer des sites web accessibles et conformes au RGAA »'
         else: t = 'Profil LinkedIn de Vincent de la Fonchais'
         a.Contents = pikepdf.String(t)
 with pdf.open_metadata() as m:
